@@ -16,6 +16,28 @@
       "shopeeUrl": "https://s.shopee.co.id/9pgmeK9Dw9",
       "image": "./images/01-rainstar-jumpsuit.jpg",
       "featured": true
+    },
+    {
+      "code": "02",
+      "title": "Paus Biru / TrailTop Tenda Bermain Anak Pop Up",
+      "category": "Mainan Edukasi",
+      "episode": "Trilogi 1 • Part 2 (Misi Rahasia Ruang Keluarga)",
+      "price": "~Rp126.800",
+      "usp": "Sistem pop-up otomatis buka dalam hitungan detik tanpa ribet rakit, dilengkapi jaring ventilasi & tas simpan, ukuran lega 180×100×75 cm untuk indoor & outdoor.",
+      "shopeeUrl": "https://s.shopee.co.id/3Vmj9VXrbo",
+      "image": "./images/02-tenda-anak-popup.jpg",
+      "featured": true
+    },
+    {
+      "code": "03",
+      "title": "GOTO Camping Tent Camp (Tenda Kemah Lipat 1–3 Orang)",
+      "category": "Mainan Edukasi",
+      "episode": "Trilogi 1 • Part 2 (Misi Rahasia Ruang Keluarga)",
+      "price": "~Rp226.228",
+      "usp": "Tenda lipat kokoh kapasitas 1–3 orang (hingga 210×160×125 cm), 2 layer pintu jaring anti-nyamuk + tudung penutup, nyaman dipakai kemah ruang keluarga maupun outdoor.",
+      "shopeeUrl": "https://s.shopee.co.id/4B2PwwLbdN",
+      "image": "./images/03-goto-camping-tent.jpg",
+      "featured": false
     }
   ]
 }
