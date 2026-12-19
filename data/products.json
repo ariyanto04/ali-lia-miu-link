@@ -1,0 +1,21 @@
+{
+  "brand": {
+    "name": "Ali, Lia, & Miu",
+    "tagline": "Cerita & Doa Anak Islami • Rekomendasi Perlengkapan Pilihan Ayah & Bunda",
+    "instagram": "https://instagram.com/",
+    "youtube": "https://youtube.com/"
+  },
+  "products": [
+    {
+      "code": "01",
+      "title": "Contoh: Jas Hujan Anak Karakter Pastel",
+      "category": "Perlengkapan Harian",
+      "episode": "Trilogi 1 • Part 1 (Sabar Saat Hujan)",
+      "price": "Rp59.000",
+      "usp": "Bahan EVA tebal ringan, ada ruang tas punggung anak, warna pastel lembut.",
+      "shopeeUrl": "https://shopee.co.id/",
+      "image": "",
+      "featured": true
+    }
+  ]
+}

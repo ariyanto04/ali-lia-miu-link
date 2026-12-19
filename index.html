@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link Bio & Rekomendasi Produk — Ali, Lia, &amp; Miu</title>
+  <style>
+    :root {
+      --bg: #FFF8EC;
+      --card: #FFFFFF;
+      --text: #2D221A;
+      --muted: #7A695C;
+      --accent: #D97742;
+      --accent-hover: #C26431;
+      --pill-bg: #F4E6D2;
+      --border: #EFE2CF;
+      --badge-bg: #2D221A;
+      --badge-text: #FFF8EC;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+    }
+    .container { max-width: 520px; margin: 0 auto; }
+    .header {
+      text-align: center;
+      padding: 16px 12px 20px;
+    }
+    .avatar {
+      width: 76px; height: 76px;
+      border-radius: 50%;
+      background: var(--pill-bg);
+      border: 3px solid #fff;
+      box-shadow: 0 4px 14px rgba(45, 34, 26, 0.08);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
+    .tagline { font-size: 0.88rem; color: var(--muted); margin-top: 4px; }
+    .search-box {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      font-size: 0.95rem;
+      color: var(--text);
+      outline: none;
+      margin-bottom: 12px;
+      transition: border-color 0.2s;
+    }
+    .search-box:focus { border-color: var(--accent); }
+    .filters {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+      scrollbar-width: none;
+    }
+    .filters::-webkit-scrollbar { display: none; }
+    .pill {
+      white-space: nowrap;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .list { display: flex; flex-direction: column; gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px;
+      box-shadow: 0 3px 10px rgba(45, 34, 26, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card.highlight {
+      border: 2px solid var(--accent);
+      box-shadow: 0 6px 20px rgba(217, 119, 66, 0.16);
+    }
+    .card-top {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .thumb {
+      width: 72px; height: 72px;
+      border-radius: 12px;
+      background: var(--pill-bg);
+      object-fit: cover;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+    .meta { flex: 1; min-width: 0; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 5px; align-items: center; }
+    .code-badge {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 7px;
+    }
+    .ep-badge {
+      background: var(--pill-bg);
+      color: var(--text);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 7px;
+    }
+    .title { font-size: 1rem; font-weight: 700; line-height: 1.3; }
+    .price { font-size: 0.85rem; font-weight: 700; color: var(--accent); margin-top: 3px; }
+    .usp { font-size: 0.84rem; color: var(--muted); }
+    .cta {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 14px;
+      border-radius: 12px;
+      transition: background 0.15s;
+    }
+    .cta:hover { background: var(--accent-hover); }
+    .empty {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      background: #fff;
+      border-radius: 16px;
+      border: 1px dashed var(--border);
+    }
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="avatar">ALM</div>
+      <h1 id="brand-name">Ali, Lia, &amp; Miu</h1>
+      <p class="tagline" id="brand-tagline">Cerita &amp; Doa Anak Islami • Rekomendasi Pilihan Ayah &amp; Bunda</p>
+    </header>
+
+    <input
+      type="search"
+      id="search"
+      class="search-box"
+      placeholder="Cari nomor kode (misal 01) atau nama produk..."
+      aria-label="Cari produk"
+    />
+
+    <div class="filters" id="filters"></div>
+    <main class="list" id="product-list"></main>
+
+    <footer class="footer">
+      <p>Ketik kode <strong>#XX</strong> sesuai yang muncul di akhir video untuk langsung menemukan produknya.</p>
+    </footer>
+  </div>
+
+  <script>
+    const state = {
+      products: [],
+      category: "Semua",
+      query: "",
+      highlightCode: new URLSearchParams(window.location.search).get("code") || ""
+    };
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, (m) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    function renderFilters() {
+      const cats = ["Semua", ...new Set(state.products.map(p => p.category).filter(Boolean))];
+      const el = document.getElementById("filters");
+      el.innerHTML = cats.map(c => `
+        <button class="pill ${state.category === c ? "active" : ""}" data-cat="${escapeHtml(c)}">
+          ${escapeHtml(c)}
+        </button>
+      `).join("");
+      el.querySelectorAll(".pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.category = btn.dataset.cat;
+          renderFilters();
+          renderProducts();
+        });
+      });
+    }
+
+    function renderProducts() {
+      const q = state.query.trim().toLowerCase().replace(/^#/, "");
+      const filtered = state.products.filter(p => {
+        const matchCat = state.category === "Semua" || p.category === state.category;
+        const matchQ = !q ||
+          (p.code || "").toLowerCase().includes(q) ||
+          (p.title || "").toLowerCase().includes(q) ||
+          (p.episode || "").toLowerCase().includes(q) ||
+          (p.usp || "").toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      const listEl = document.getElementById("product-list");
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="empty">Produk belum ditemukan. Coba hapus kata kunci pencarian ya, Ayah/Bunda.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(p => {
+        const isHighlight = state.highlightCode && state.highlightCode === p.code;
+        const thumbHtml = p.image
+          ? `<img class="thumb" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" loading="lazy" />`
+          : `<div class="thumb">#${escapeHtml(p.code)}</div>`;
+        return `
+          <article class="card ${isHighlight ? "highlight" : ""}" id="code-${escapeHtml(p.code)}">
+            <div class="card-top">
+              ${thumbHtml}
+              <div class="meta">
+                <div class="badges">
+                  <span class="code-badge">#${escapeHtml(p.code)}</span>
+                  ${p.episode ? `<span class="ep-badge">${escapeHtml(p.episode)}</span>` : ""}
+                </div>
+                <div class="title">${escapeHtml(p.title)}</div>
+                ${p.price ? `<div class="price">${escapeHtml(p.price)}</div>` : ""}
+              </div>
+            </div>
+            ${p.usp ? `<p class="usp">${escapeHtml(p.usp)}</p>` : ""}
+            <a class="cta" href="${escapeHtml(p.shopeeUrl || "#")}" target="_blank" rel="noopener noreferrer">
+              Lihat di Shopee (#${escapeHtml(p.code)})
+            </a>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      if (state.highlightCode) {
+        state.query = state.highlightCode;
+        document.getElementById("search").value = state.highlightCode;
+      }
+      try {
+        const res = await fetch("./data/products.json", { cache: "no-store" });
+        const data = await res.json();
+        if (data.brand) {
+          document.getElementById("brand-name").textContent = data.brand.name || "Ali, Lia, & Miu";
+          document.getElementById("brand-tagline").textContent = data.brand.tagline || "";
+        }
+        state.products = Array.isArray(data.products) ? data.products : [];
+      } catch (err) {
+        console.error("Gagal memuat products.json:", err);
+      }
+      renderFilters();
+      renderProducts();
+    }
+
+    document.getElementById("search").addEventListener("input", (e) => {
+      state.query = e.target.value;
+      renderProducts();
+    });
+
+    init();
+  </script>
+</body>
+</html>
