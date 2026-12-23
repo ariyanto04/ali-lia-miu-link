@@ -43,7 +43,7 @@
       "code": "04",
       "title": "ZHYO Lampu Proyektor Bintang Mini HD 2-in-1 (USB)",
       "category": "Kamar & Tidur",
-      "episode": "Trilogi 1 • Part 3 (Liburan di Rumah Lebih Seru)",
+      "episode": "Trilogi 1 • Part 1 (Kok Ada Bayangan di Dinding?!)",
       "price": "~Rp87.000",
       "usp": "2 mode dalam 1 sentuhan (lampu tidur lembut ramah mata + proyektor bintang HD), kepala putar 360°, kecerahan bisa diatur, praktis pakai daya USB.",
       "shopeeUrl": "https://s.shopee.co.id/9AR5uWJY9g",
@@ -54,12 +54,34 @@
       "code": "05",
       "title": "Ruvia Lampu Tidur Proyektor Galaksi & Paus Mini USB",
       "category": "Kamar & Tidur",
-      "episode": "Trilogi 1 • Part 3 (Liburan di Rumah Lebih Seru)",
+      "episode": "Cadangan Kamar & Tidur",
       "price": "~Rp199.000",
       "usp": "Lampu tidur 2-in-1 dengan cahaya hangat tanpa silau & proyeksi langit galaksi/paus yang menenangkan, desain mungil ringan mudah diletakkan di kamar anak.",
       "shopeeUrl": "https://s.shopee.co.id/qlxzPir1Y",
       "image": "./images/05-ruvia-proyektor-galaksi.jpg",
       "featured": false
+    },
+    {
+      "code": "06",
+      "title": "Selimut Anak Katun Lembut Karakter (Motif Bolak-Balik)",
+      "category": "Kamar & Tidur",
+      "episode": "Trilogi 1 • Part 2 (Jangan Lupa Baca Doa Sebelum Merem!)",
+      "price": "~Rp99.000",
+      "usp": "Bahan katun halus dan adem yang nyaman menutupi seluruh badan anak (ukuran ~110×130 cm), motif karakter di kedua sisi, mudah dicuci serta awet dipakai harian.",
+      "shopeeUrl": "https://s.shopee.co.id/5frK2tYFsS",
+      "image": "./images/06-selimut-anak-katun.jpg",
+      "featured": true
+    },
+    {
+      "code": "07",
+      "title": "KLEVO Elara Jam Weker Alarm Anak (Warna Pastel)",
+      "category": "Kamar & Tidur",
+      "episode": "Trilogi 1 • Part 3 (Pagi-Pagi Ali Bangun Paling Duluan!)",
+      "price": "Rp97.900 – Rp99.900",
+      "usp": "Alarm twin bell logam nyaring dengan 1 baterai AA (membantu anak bangun pagi tanpa HP di kamar), desain pastel estetik (Pink, Biru, Hijau, Coklat), ukuran 12×5,5×15,5 cm berlensa kaca.",
+      "shopeeUrl": "https://s.shopee.co.id/7KzY2xTOwH",
+      "image": "./images/07-klevo-elara-jam-weker.jpg",
+      "featured": true
     }
   ]
 }
